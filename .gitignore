@@ -1,0 +1,8 @@
+# Ignore asset source files
+/assets/Source/
+/assets/Model/
+/assets/Animations/
+/assets/Skins/Source/
+
+# Ignore zip files
+*.zip
